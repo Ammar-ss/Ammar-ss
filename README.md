@@ -3,13 +3,12 @@
   <img src="assets/banner-light.svg" width="100%" alt="Ammar Bhilwarawala. Medical image segmentation, measurement and evaluation.">
 </picture>
 
-Hi! I'm Ammar, a final-year computer science undergraduate at KIIT, Bhubaneswar (CGPA 9.03/10).
-I work on medical image analysis, mostly on getting reliable measurements out of images: segment
-the structure, measure it, and check that the result holds up on data the model has never seen.
+Hi! I'm Ammar, a final-year computer science undergraduate at KIIT, Bhubaneswar with a CGPA of 9.05/10.
+I work on medical image analysis, mostly on getting reliable measurements of images, dealing with segmentation, measurement, and verifiability to ensure clinical relevance.
 
-So far that has meant fetal head biometry in my papers and, as a research intern in Prof. Xiaomeng
-Li's group at HKUST in 2026, measurement in echocardiography. I care about the evaluation as much
-as the model: held-out test sets, errors in millimetres, repeated runs, and tests across datasets.
+So far that has meant fetal head biometry in my papers (published ones) and, as a research intern in Prof. Xiaomeng
+Li's group at HKUST in 2026, I worked on measurement in echocardiography. I care about the evaluation as much
+as the model, so I put emphasis on practices like held-out test sets, errors in millimetres, repeated runs, and tests across datasets.
 
 ## Segmentation and measurement
 
@@ -72,11 +71,8 @@ maps onto the paper.
 
 ## Next
 
-I'm applying to research master's and PhD programs in medical image analysis for 2027. What I want
-to do next: segmentation at larger scale and in 3D, and using anatomical shape to catch the errors
-that overlap scores like Dice miss. If your group works on this, I'd love to talk.
+I'm applying to different programs to ensure continuation in Medical Image Analysis.
 
-Day to day: Python and PyTorch, U-Net and Mamba models, LaTeX, Linux, Docker, and plenty of free
-Kaggle GPU hours.
+Day to day: Python and PyTorch, U-Net and Mamba models, LaTeX, Linux, Docker, and plenty of free Kaggle GPU hours.
 
 [ammarbhilwarawala@gmail.com](mailto:ammarbhilwarawala@gmail.com) · [LinkedIn](https://linkedin.com/in/ammar-bww) · [Hugging Face](https://huggingface.co/Ammar-ss) · [Kaggle](https://kaggle.com/ammarbhilwarawala) · [CV](https://drive.google.com/file/d/1-nYz_Jh647ffEowdqI215mtPx-tyfHsk/view?usp=drive_link)
