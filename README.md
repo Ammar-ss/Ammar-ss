@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Ammar Bhilwarawala. Medical image segmentation, mostly fetal ultrasound.">
 </picture>
 
-Hi! I'm a final-year computer science undergraduate at KIIT, Bhubaneswar (CGPA 9.03/10), and in
+Hi! I'm a final-year computer science undergraduate at KIIT, Bhubaneswar with a CGPA of 9.05/10, and in
 2026 I was a research intern in Prof. Xiaomeng Li's group at HKUST. Most of what I build segments
 the fetal head in ultrasound.
 
